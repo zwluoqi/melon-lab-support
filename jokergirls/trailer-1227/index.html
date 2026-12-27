@@ -1,0 +1,49 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>命运牌 宣传片 v2 分镜</title>
+<style>body{background:#15131a;color:#eee;font-family:sans-serif;max-width:1100px;margin:auto;padding:12px;line-height:1.6}table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid #444;padding:4px 6px;font-size:14px}th{background:#2a2633}.g{display:flex;flex-wrap:wrap;gap:8px}figure{margin:0;width:160px}figure img{width:160px;border-radius:6px}figcaption{font-size:11px;color:#aaa;word-break:break-all}video{width:100%;max-width:800px}</style>
+<h1>命运牌 宣传片 v2：分镜方案（制作中，需求 #914）</h1>
+<h2>镜头里用到的游戏原图</h2><div class="g"><figure><img src="img/wanqing_match_normal.jpg"><figcaption>wanqing/match_normal.png</figcaption></figure><figure><img src="img/ingrid_match_normal.jpg"><figcaption>ingrid/match_normal.png</figcaption></figure><figure><img src="img/ayaka_date_normal.jpg"><figcaption>ayaka/date_normal.png</figcaption></figure><figure><img src="img/vera_date_normal.jpg"><figcaption>vera/date_normal.png</figcaption></figure><figure><img src="img/aygul_fest_normal.jpg"><figcaption>aygul/fest_normal.png</figcaption></figure><figure><img src="img/charlotte_date_normal.jpg"><figcaption>charlotte/date_normal.png</figcaption></figure><figure><img src="img/ingrid_match_shy.jpg"><figcaption>ingrid/match_shy.png</figcaption></figure><figure><img src="img/cg_wanqing_cg1.jpg"><figcaption>cg/wanqing_cg1.jpg</figcaption></figure><figure><img src="img/cg_ayaka_love1.jpg"><figcaption>cg/ayaka_love1.jpg</figcaption></figure><figure><img src="img/cg_aygul_love1.jpg"><figcaption>cg/aygul_love1.jpg</figcaption></figure><figure><img src="img/cg_vera_love1.jpg"><figcaption>cg/vera_love1.jpg</figcaption></figure><figure><img src="img/cg_wanqing_champ.jpg"><figcaption>cg/wanqing_champ.jpg</figcaption></figure><figure><img src="img/cg_ingrid_champ.jpg"><figcaption>cg/ingrid_champ.jpg</figcaption></figure><figure><img src="img/cg_aygul_champ.jpg"><figcaption>cg/aygul_champ.jpg</figcaption></figure></div>
+<p>重做 #8（case-808）的宣传片。负责人对上一版的意见：① 角色和游戏差距很大（AI 从零画了平涂二次元脸，和游戏的精致半写实立绘不是同一个人）；② 没有体现核心玩法（金牌、宝石光束、城市烟花都是抽象符号）；③ 无语言的空镜头太多，信息量少，节奏慢（25 s 只有约 10 刀）。
+负责人定的叙事顺序：<strong>开局先展示美女 → 跟美女打牌的策略核心玩法 → 跟美女恋爱 → 跟多个美女恋爱</strong>。</p>
+<p>素材清单：① 横版商店宣传片 trailer 1 支（16:9，约 30 s）；② 同内容竖版 9:16 剪辑 1 支（首页推荐用）；附 1 秒一格接触表各 1 张、分镜 / 剪辑表 JSON。做法是「实机画面 + CG 包装」，不是纯 AI CG：玩法镜头一律用游戏真实画面（真实数字、牌面、UI），加虚拟运镜（急推、甩镜、慢放、震屏、粒子）；女主镜头一律以游戏自己的立绘 / CG 当首帧做图生视频，只允许微动（眨眼、发丝、转头、抬手、镜头慢推），不许重画脸和衣服，长相必须和游戏一模一样。
+游戏信息：正式名《命运牌：心动模拟器》，TapTap app_id 1003219，TapTap 制造（Maker）竖屏项目，仓库 zwluoqi/JokerGirls 分支 <strong>pvp</strong>（不是 main）。核心玩法：出牌凑牌型（对子 / 顺子 / 同花 / 皇家同花顺）拿「点数（蓝）× 倍率（红）」的分，打到目标分过关；过关进商店买装备，装备栏从左到右依次结算（+3倍率、X2倍率、X1.5倍率），一手普通牌打出几百万上亿分；巡回赛每站决赛的对手是女主，每位有自己的打法和母语台词；打赢推进她的恋爱剧情（CG + 配音），10 位女主都能谈。画风关键词：精致半写实二次元 CG（照游戏立绘），夜色暖金 + 玫红。实机录制：devtools/record.sh（录制壳 devtools/rec/main.lua，导演脚本 scripts/ui/director.lua，参数 -dv-new -dv-nosave，不要 -dv-notch；-dv-jokers / -dv-money / -dv-deck 等调试参数可直接摆出装备和牌局），按 maker-store-capture skill 经 rec_guard 排队。已有实机录屏可直接剪：store/gameplay-1224-upload.mp4（1080×1920，含英格丽德一整局：特大目标分 8,000 → 出牌 → 9,732 万 → 击败；入围赛 653.9 万 → 过关；商店买装备；晚晴拥抱 CG），建议按下面分镜高分辨率重录关键镜头。
+参考素材：女主立绘（透明底，图生视频首帧 / 侧边陈列）：晚晴 assets/image/story/wanqing/match_normal.png、英格丽德 ingrid/match_normal.png（军装）、绫香 ayaka/date_normal.png（和服，只取上半身）、薇拉 vera/date_normal.png（毛线帽围巾）、阿依古丽 aygul/fest_normal.png、夏洛特 charlotte/date_normal.png（风衣，只取上半身）。恋爱 CG（assets/image/story/cg/）：晚晴拥抱 wanqing_cg1.jpg；牵手第一人称三连 ayaka_love1.jpg（和服牵手）→ aygul_love1.jpg（雪山牵手）→ vera_love1.jpg（冰面牵手）；夺冠 wanqing_champ.jpg、ingrid_champ.jpg、aygul_champ.jpg。🔴 不要用 all_cast.jpg / all_pool_party.jpg（泳装），不要用任何 <em><em>love3、camille</em></em>、layla_<em>、madison_</em> 的 CG、<em>/sexy_</em> 立绘、wanqing/match_happy.png（领口低）。台词（assets/audio/story_voice/*.mp3，游戏现成配音）：wanqing_819ad761「最普通的牌，也能赢。」1.8 s；ingrid_dda76d12「外卡——立正！」（德）1.4 s；wanqing_5839c99d「……刚才那个，不算。」1.6 s；ayaka_e0f0539c「哼，算你帅。」（日）2.6 s；vera_9fcb4c90「手。……给我握一下。」（俄）1.9 s；wanqing_a1781a81「我的人，不许输。」1.5 s。音效 assets/audio/sfx/：card_deal、card_play、xmult_hit、score_fire、score_total、run_win、affection_up。配乐 assets/audio/bgm/title.ogg（125 BPM），或 Lyria 出同风格更燃的曲子。字标 assets/image/ui/logo.png（片尾，endcard_layers.py --color；不要 store/relaunch1216/logo 的「鬼牌少女」旧字标）。
+规格与红线：横版 1920×1080、竖版 1080×1920，H.264，约 30 s，约 −15 LUFS。横版构图：竖屏实机画面放中间（满高、带一点 3D 透视和景深），两侧放当前镜头对应女主的立绘 / 虚化背景，不要黑边。🔴 <strong>每一刀都要有信息</strong>：大字标题或角色台词，单刀 0.8–1.6 s，全片约 20 刀，卡音乐重拍。外语台词下方配中文字幕（就用上面引号里的中文）。大字标题只用下面分镜里给的原文，逐字核对，不许错字。🔴 本游戏 12-24 宣传片被驳回过（低胸、深V、乳沟特写），所有女主镜头逐帧检查，领口以下有露出就裁掉或换镜头；不出现赌场元素（筹码、硬币、钞票、骰子、荷官）；画面文字里不要出现 赌 / 下注 / 押 / 筹码 / 奖池 / 充值 这些字；不出现真实地标；不要扑克花色、小丑图案。AI 生成的镜头去掉自带人声。
+交付位置：分镜 / 剪辑表 / 脚本放 devtools/trailer/v2/（推 case/&lt;编号&gt;，基于 pvp）；成片 trailer-1227.mp4（横）、trailer-1227-9x16.mp4（竖）和两张接触表传本仓库 GitHub Release「case-&lt;编号&gt;」；原片不进 git。
+验收标准：第 1 秒就是美女正脸；7 秒内认识 5 位以上女主；7–18 秒看得懂「对手是她 → 凑牌型 → 买装备 → 装备连锁 → 爆分击败她」；之后是恋爱 CG 和「多个女主都能谈」；所有女主和游戏立绘 / CG 一模一样（把成片帧和原图并排放进接触表）；无露胸 / 深V / 擦边帧、无错字、台词清楚、卡点准；附接触表。</p>
+<h2>分镜（约 30 s，可按音乐微调；★ = 游戏实机画面）</h2>
+<p><strong>一、开场：先看美女（0–7 s）</strong>
+| 时间 | 镜头 | 画面 | 字 / 声 |
+|---|---|---|---|
+| 0.0–1.8 | 近景，慢推 | 晚晴（match_normal 首帧）抬眼看镜头，微笑 | 台词「最普通的牌，也能赢。」 |
+| 1.8–3.0 | 中近景，甩镜入 | 英格丽德军装，目光锐利 | 名牌「英格丽德」 |
+| 3.0–4.0 | 中近景 | 绫香和服（上半身），轻摇扇子 | 名牌「绫香」 |
+| 4.0–5.0 | 中近景 | 薇拉围巾毛线帽，低头抬眼 | 名牌「薇拉」 |
+| 5.0–6.0 | 中近景 | 阿依古丽节日装转身回头 | 名牌「阿依古丽」 |
+| 6.0–7.0 | 六人快闪拼成一排 | 六位女主并排定格 | 大字「10 位女主，坐在你对面」 |</p>
+<p><strong>二、和她打牌：策略玩法（7–18 s）</strong>
+| 时间 | 镜头 | 画面 | 字 / 声 |
+|---|---|---|---|
+| 7.0–8.4 | 急推 | 英格丽德指向镜头（游戏剧情帧 / 立绘首帧） | 台词「外卡——立正！」+ 字幕 |
+| 8.4–9.4 | ★ 横幅砸入 | 「特大目标分 8,000」 | 大字「每站决赛，对手是她」 |
+| 9.4–10.8 | ★ 俯拍推近 | 选 5 张牌出牌，牌型横幅扫过 | 大字「凑牌型」 |
+| 10.8–12.2 | ★ 中景 | 商店打开装备、购买 | 大字「买装备，配你的套路」 |
+| 12.2–14.0 | ★ 微距，三次卡拍急推 | 装备栏从左到右依次亮起：「+3倍率」「X2倍率」「X1.5倍率」 | 大字「装备从左到右连锁」，xmult_hit ×3 |
+| 14.0–15.6 | ★ 急推 + 震屏 + 慢放 | 分数从 0 滚到 9,732 万，远超 8,000 | 大字「一手牌，9732 万」 |
+| 15.6–17.0 | ★ 定格 | 「击败！」印章 | score_total |
+| 17.0–18.0 | 近景 | 英格丽德脸红别开眼（ingrid/match_shy.png 首帧） | — |</p>
+<p><strong>三、和她恋爱（18–22 s）</strong>
+| 时间 | 镜头 | 画面 | 字 / 声 |
+|---|---|---|---|
+| 18.0–20.5 | 慢推，音乐收 | 晚晴拥抱 wanqing_cg1.jpg | 台词「……刚才那个，不算。」，大字「赢下她，解锁恋爱剧情」 |
+| 20.5–22.0 | ★ 特写 | 好感上升 / 新 CG 解锁 | affection_up |</p>
+<p><strong>四、不止一位（22–27.5 s）——牵手匹配剪辑</strong>
+三张第一人称牵手 CG，伸出的手在画面里对齐到同一位置，换人不换手（match cut），台词可以拖进下一刀（J/L cut）：
+| 时间 | 画面 | 字 / 声 |
+|---|---|---|
+| 22.0–23.6 | 绫香和服牵手 ayaka_love1.jpg | 台词 ayaka_e0f0539c「哼，算你帅。」（日）+ 字幕 |
+| 23.6–24.8 | 阿依古丽雪山牵手 aygul_love1.jpg | 大字「下一位」 |
+| 24.8–26.4 | 薇拉冰面牵手 vera_love1.jpg | 台词 vera_9fcb4c90「手。……给我握一下。」（俄）+ 字幕 |
+| 26.4–27.5 | 三张夺冠 CG（晚晴 / 英格丽德 / 阿依古丽）三分屏 | 大字「10 段恋爱，全程配音」 |</p>
+<p><strong>五、片尾（27.5–30.5 s）</strong>
+晚晴 wanqing_champ.jpg 捧杯慢推 + 字标 logo.png，台词「我的人，不许输。」，字标停 ≥2 s。</p>
+<h2>附：上一版（已作废，仅供对比）</h2><video src="trailer-1226.mp4" controls playsinline preload="none"></video>
